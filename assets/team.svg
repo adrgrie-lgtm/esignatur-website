@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1184 880" width="1184" height="880" role="img" aria-label="Illustration der beiden Gründer">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#FDFAF0"/>
+      <stop offset="0.6" stop-color="#FBF5E2"/>
+      <stop offset="1" stop-color="#F2E6CB"/>
+    </linearGradient>
+    <linearGradient id="navy2" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#14305F"/>
+      <stop offset="1" stop-color="#08183A"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#E7DCC2"/>
+      <stop offset="1" stop-color="#D9CBA9"/>
+    </linearGradient>
+    <filter id="s1" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="26" flood-color="#08183A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="s2" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#08183A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1184" height="880" fill="url(#bg2)"/>
+  <circle cx="940" cy="180" r="210" fill="#F7EDD2"/>
+  <circle cx="210" cy="700" r="170" fill="#F5E9CB" opacity="0.85"/>
+  <rect y="742" width="1184" height="138" fill="#EDE0BF" opacity="0.6"/>
+
+  <!-- Linke Figur -->
+  <g filter="url(#s1)">
+    <path d="M150 880 C 152 712 214 612 318 584 L 318 880 Z" fill="url(#navy2)"/>
+    <path d="M486 880 C 484 712 422 612 318 584 L 318 880 Z" fill="url(#navy2)"/>
+    <rect x="276" y="512" width="84" height="110" rx="32" fill="#E8C4A0"/>
+    <circle cx="318" cy="404" r="104" fill="#F1D3AF"/>
+    <path d="M214 412 C 206 316 248 274 318 274 C 388 274 430 316 422 412 C 416 362 386 336 318 340 C 250 344 220 366 214 412 Z" fill="#221D1A"/>
+    <path d="M282 446 C 292 436 306 434 314 440" stroke="#C9A27C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M356 440 C 364 434 378 436 388 446" stroke="#C9A27C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M296 482 C 310 492 328 492 342 482" stroke="#C08A63" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M246 594 C 258 628 282 650 318 650 C 354 650 378 628 390 594 L 390 880 L 246 880 Z" fill="#FBF5E2"/>
+    <path d="M318 650 L 290 880 L 346 880 Z" fill="#BF8F00"/>
+    <path d="M288 616 L 318 676 L 348 616" fill="none" stroke="#0E2049" stroke-width="5.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Rechte Figur -->
+  <g filter="url(#s1)">
+    <path d="M698 880 C 700 728 756 636 850 610 L 850 880 Z" fill="url(#sand)"/>
+    <path d="M1002 880 C 1000 728 944 636 850 610 L 850 880 Z" fill="url(#sand)"/>
+    <rect x="812" y="542" width="78" height="104" rx="30" fill="#DFB48C"/>
+    <circle cx="850" cy="442" r="98" fill="#E9C29B"/>
+    <path d="M756 450 C 750 356 790 316 850 316 C 910 316 950 356 944 450 C 938 404 908 380 850 384 C 792 388 762 408 756 450 Z" fill="#3A2B22"/>
+    <path d="M818 482 C 828 472 840 470 848 476" stroke="#B98A62" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M886 476 C 894 470 906 472 916 482" stroke="#B98A62" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M832 516 C 844 526 860 526 872 516" stroke="#B07A52" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M790 618 C 800 652 820 672 850 672 C 880 672 900 652 910 618 L 910 880 L 790 880 Z" fill="#FFFFFF"/>
+    <path d="M850 672 L 826 880 L 874 880 Z" fill="#0E2049"/>
+  </g>
+
+  <!-- gemeinsamer Vertrag -->
+  <g transform="rotate(-4 592 700)" filter="url(#s2)">
+    <rect x="432" y="568" width="330" height="252" rx="12" fill="#FFFFFF" stroke="#E7DDC2" stroke-width="2"/>
+    <rect x="464" y="606" width="122" height="12" rx="6" fill="#0E2049" opacity="0.8"/>
+    <rect x="464" y="636" width="252" height="9" rx="4.5" fill="#B9C0CE"/>
+    <rect x="464" y="660" width="252" height="9" rx="4.5" fill="#B9C0CE"/>
+    <rect x="464" y="684" width="204" height="9" rx="4.5" fill="#B9C0CE"/>
+    <path d="M468 748 c 18 -28 32 -28 40 -6 s 22 26 38 4 26 -26 50 -12" fill="none" stroke="#BF8F00" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="722" cy="770" r="22" fill="#FBF5E2" stroke="#EBD187" stroke-width="5"/>
+    <path d="M713 770 l 7 7 l 13 -14" fill="none" stroke="#7A5C00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

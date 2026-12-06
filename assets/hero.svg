@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1184" width="880" height="1184" role="img" aria-label="Illustration: Person hält einen Vertrag in der Hand">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#FDFAF0"/>
+      <stop offset="0.55" stop-color="#FBF5E2"/>
+      <stop offset="1" stop-color="#F3E8CE"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#122A5C"/>
+      <stop offset="1" stop-color="#08183A"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FBF7EC"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="30" flood-color="#08183A" flood-opacity="0.18"/>
+    </filter>
+    <filter id="soft2" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#08183A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="880" height="1184" fill="url(#bg)"/>
+  <circle cx="660" cy="286" r="250" fill="#F7EDD2"/>
+  <circle cx="176" cy="892" r="180" fill="#F5E9CB" opacity="0.8"/>
+  <path d="M0 980 C 180 900 230 1060 420 1120 C 560 1164 700 1120 880 1040 L 880 1184 L 0 1184 Z" fill="#EFE2C2" opacity="0.55"/>
+
+  <!-- Figur -->
+  <g filter="url(#soft)">
+    <path d="M204 1184 C 206 1024 268 900 372 864 L 372 1116 C 372 1156 366 1172 358 1184 Z" fill="url(#suit)"/>
+    <path d="M676 1184 C 674 1024 612 900 508 864 L 508 1116 C 508 1156 514 1172 522 1184 Z" fill="url(#suit)"/>
+    <rect x="394" y="770" width="92" height="128" rx="34" fill="#E8C4A0"/>
+    <path d="M386 852 C 410 888 470 888 494 852 L 494 902 L 386 902 Z" fill="#08183A"/>
+    <circle cx="440" cy="654" r="112" fill="#F1D3AF"/>
+    <path d="M330 660 C 322 556 366 512 440 512 C 514 512 558 556 550 660 C 544 606 512 578 440 582 C 368 586 336 612 330 660 Z" fill="#1E1A18"/>
+    <path d="M440 560 C 386 560 352 596 344 648 C 372 616 402 602 440 602 C 478 602 510 616 536 648 C 528 596 494 560 440 560 Z" fill="#2A2522"/>
+    <path d="M380 700 C 392 688 408 686 418 692" stroke="#C9A27C" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M462 692 C 472 686 488 688 500 700" stroke="#C9A27C" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M414 738 C 430 750 450 750 466 738" stroke="#C08A63" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M358 902 C 372 940 396 966 440 966 C 484 966 508 940 522 902 L 522 1184 L 358 1184 Z" fill="#FBF5E2"/>
+    <path d="M440 966 L 404 1184 L 476 1184 Z" fill="#BF8F00"/>
+    <path d="M404 924 L 440 1002 L 476 924" fill="none" stroke="#0E2049" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Vertrag -->
+  <g transform="rotate(-7 452 1010)" filter="url(#soft2)">
+    <rect x="252" y="846" width="400" height="330" rx="14" fill="url(#paper)" stroke="#E7DDC2" stroke-width="2"/>
+    <rect x="292" y="892" width="150" height="14" rx="7" fill="#0E2049" opacity="0.8"/>
+    <rect x="292" y="930" width="320" height="10" rx="5" fill="#B9C0CE"/>
+    <rect x="292" y="960" width="320" height="10" rx="5" fill="#B9C0CE"/>
+    <rect x="292" y="990" width="264" height="10" rx="5" fill="#B9C0CE"/>
+    <rect x="292" y="1020" width="300" height="10" rx="5" fill="#B9C0CE"/>
+    <path d="M296 1092 c 22 -34 38 -34 48 -8 s 26 30 46 4 30 -32 60 -14" fill="none" stroke="#BF8F00" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="596" cy="1122" r="26" fill="#FBF5E2" stroke="#EBD187" stroke-width="6"/>
+    <path d="M585 1122 l 8 8 l 15 -16" fill="none" stroke="#7A5C00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Hände -->
+  <path d="M286 1084 c -18 -14 -40 -4 -38 18 c 2 22 30 40 56 44 c 12 2 22 -2 26 -10 l 12 -22 Z" fill="#F1D3AF"/>
+  <path d="M610 1036 c 18 -12 38 0 34 22 c -4 22 -30 38 -56 40 c -12 1 -20 -4 -24 -12 l -8 -22 Z" fill="#F1D3AF"/>
+
+  <!-- Badge -->
+  <g transform="translate(96 176)" filter="url(#soft2)">
+    <rect width="252" height="76" rx="38" fill="#FFFFFF" opacity="0.94"/>
+    <circle cx="40" cy="38" r="17" fill="#FBF5E2" stroke="#EBD187" stroke-width="4"/>
+    <path d="M32 38 l 6 6 l 11 -12" fill="none" stroke="#7A5C00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="72" y="26" width="130" height="10" rx="5" fill="#0E2049" opacity="0.75"/>
+    <rect x="72" y="44" width="92" height="9" rx="4.5" fill="#B9C0CE"/>
+  </g>
+</svg>
