@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>e-Signature: Verträge digital unterschreiben lassen</title>
+<meta name="description" content="Verträge digital unterschreiben lassen: hochladen, Unterzeichner eintragen, senden. Fortgeschrittene elektronische Signatur nach eIDAS bei jedem Dossier – dauerhaft kostenlos, ohne Zahlungsdaten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M14 9l2 2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-3.5 3.1-6 7-6s7 2.5 7 6"/><path d="M17 5.2a3.5 3.5 0 0 1 0 6.6M18.5 15.4c2.1.7 3.5 2.5 3.5 5.6"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13 13 20a2 2 0 0 1-3 0L3 13V3h10l7 7a2 2 0 0 1 0 3z"/><circle cx="8" cy="8" r="1.4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-usercheck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.5 3.1-6 7-6 1.4 0 2.7.3 3.8 1"/><path d="m15 18 2 2 4-4"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V6l7-3 7 3v15"/><path d="M9 10h1M14 10h1M9 14h1M14 14h1M10 21v-4h4v4"/></symbol>
+  <symbol id="i-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13" rx="2"/><path d="M8.5 7V5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v2M2.5 12h19M10 12v2h4v-2"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a3.5 3.5 0 0 0 4.6 4.6l-9 9a2.4 2.4 0 0 1-3.4-3.4z"/><path d="M14.7 6.3 17 4l3 3-2.3 2.3"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v11h14V10"/><path d="M10 21v-6h4v6"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1 2 2 0 1 1-4 0 1.6 1.6 0 0 0-2.7-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 4.6 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.1-2.7l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 2.7-1.1 2 2 0 1 1 4 0 1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7 2 2 0 1 1 0 4z"/></symbol>
+  <symbol id="i-collect" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></symbol>
+  <symbol id="i-seal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 8 5-3 5 3-1.5-8"/><path d="m10 9 1.5 1.5L14.5 7"/></symbol>
+  <symbol id="i-win" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6 10.4 4.6v6.7H3zM11.4 4.4 21 3v8.3h-9.6zM3 12.4h7.4v6.9L3 18.3zM11.4 12.4H21V21l-9.6-1.4z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.1-.9-1.6 0-3.1.9-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.5.8 1.2 1.7 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.4 0 1.9.8 3.1.8 1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.5-3.8zM14 5.6c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.5z"/></symbol>
+  <symbol id="i-squiggle" viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 15c4-9 7-9 9-3s5 7 9 1 6-8 12-4"/></symbol>
+</svg>
+
+<header class="header">
+  <div class="header__inner">
+    <a class="logo" href="#">
+      <svg class="logo__mark"><use href="#i-squiggle"/></svg>
+      <span class="logo__text">e-Signature</span>
+    </a>
+    <nav class="nav">
+      <a href="#funktionen">Funktionen</a>
+      <a href="#drucker">Drucker</a>
+      <a href="#branchen">Anwendungsbeispiele</a>
+      <a href="#preise">Kostenlos</a>
+      <a href="#stufen">Welche Unterschrift?</a>
+    </nav>
+    <div class="header__actions">
+      <a class="login" href="#">Anmelden</a>
+      <a class="btn btn--light" href="#preise">Kostenlos starten</a>
+      <button class="burger" type="button" aria-label="Menü" aria-expanded="false" id="burger">
+        <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#funktionen">Funktionen</a>
+    <a href="#drucker">Drucker</a>
+    <a href="#branchen">Anwendungsbeispiele</a>
+    <a href="#preise">Kostenlos</a>
+    <a href="#stufen">Welche Unterschrift?</a>
+    <a href="#">Anmelden</a>
+    <a class="btn btn--light btn--full" href="#preise">Kostenlos starten</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap hero__inner">
+    <div>
+      <p class="eyebrow">Digital unterschreiben, aus Deutschland</p>
+      <h1>Verträge digital unterschreiben lassen<span class="dot">.</span></h1>
+      <p class="lead">Vertrag hochladen, Unterzeichner auswählen, absenden. Unterschrieben wird am Handy oder im Browser – mit fortgeschrittener elektronischer Signatur nach eIDAS und einem Signaturnachweis samt Zeitstempel für jedes Dossier.</p>
+      <div class="badges">
+        <span class="badge">Fortgeschrittene Signatur nach eIDAS</span>
+        <span class="badge">Server in Deutschland</span>
+        <span class="badge">DSGVO-konform</span>
+      </div>
+      <a class="btn btn--primary" href="#preise">Kostenlos loslegen</a>
+    </div>
+    <div class="hero__media">
+      <img src="assets/hero.jpg" alt="Illustration: Person hält einen Vertrag in der Hand">
+      <button class="play" type="button"><span><svg><use href="#i-play"/></svg></span>Film ansehen</button>
+    </div>
+  </div>
+</section>
+
+<!-- Drucken. Senden. Unterschrieben. -->
+<section class="section bg-navy" id="funktionen">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow">Digitale Unterschrift für Verträge</p>
+        <h2>Drucken. Senden. Unterschrieben<span class="dot">.</span></h2>
+        <p>Im Programm auf Drucken klicken und e-Signature als Drucker wählen: Mietvertrag, Maklervertrag oder Auftrag liegen sofort versandfertig vor und werden digital unterschrieben – mit fortgeschrittener Signatur (FES, englisch AES) bei jedem Dossier, egal wie viele Personen unterschreiben.</p>
+        <a class="btn btn--light" href="#preise">Kostenlos loslegen</a>
+        <p class="note">Ohne Zahlungsdaten, ohne Grundgebühr und ohne Abo.</p>
+      </div>
+
+      <div class="dossier">
+        <div class="dossier__head">
+          <div class="dossier__icon"><svg><use href="#i-file"/></svg></div>
+          <div>
+            <div class="dossier__title">Mietvertrag Wiesenweg 14</div>
+            <div class="dossier__meta">Dossier · 4 Dokumente · 3 Unterzeichner</div>
+          </div>
+          <span class="tag">FES / AES</span>
+        </div>
+        <div class="progress"><i></i></div>
+        <div class="dossier__progress-label">2 von 3 unterschrieben</div>
+        <ul class="signers">
+          <li>
+            <span class="avatar">SK</span>
+            <span class="who"><strong>Sophie Krämer</strong><span>Mieterin</span></span>
+            <span class="state state--done">Unterschrieben</span>
+          </li>
+          <li>
+            <span class="avatar">JK</span>
+            <span class="who"><strong>Jan Krämer</strong><span>Mieter</span></span>
+            <span class="state state--done">Unterschrieben</span>
+          </li>
+          <li>
+            <span class="avatar">S</span>
+            <span class="who"><strong>Sonnenhof Grundbesitz GbR</strong><span>Vermieterin</span></span>
+            <span class="state state--open">Geöffnet</span>
+          </li>
+        </ul>
+        <div class="dossier__foot"><svg><use href="#i-squiggle"/></svg> Ein Dossier, egal wie viele Dokumente und Unterschriften</div>
+      </div>
+    </div>
+
+    <ul class="checklist">
+      <li><svg><use href="#i-check"/></svg>Fortgeschrittene Signatur (FES / AES) nach eIDAS Art. 26</li>
+      <li><svg><use href="#i-check"/></svg>Kostenlos, ohne Grundgebühr und ohne Abo</li>
+      <li><svg><use href="#i-check"/></svg>Mehrere Dokumente in einem Dossier</li>
+      <li><svg><use href="#i-check"/></svg>Beliebig viele Nutzer im Team</li>
+      <li><svg><use href="#i-check"/></svg>Signaturnachweis zu jedem Dossier</li>
+      <li><svg><use href="#i-check"/></svg>Zehn Jahre Aufbewahrung</li>
+      <li><svg><use href="#i-check"/></svg>Aus jedem Programm drucken</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Kennen Sie das? -->
+<section class="section bg-white">
+  <div class="wrap">
+    <p class="eyebrow">Kennen Sie das?</p>
+    <h2>Der Vertrag ist fertig. Die Unterschrift fehlt<span class="dot">.</span></h2>
+    <p class="pullquote">Der Mietvertrag liegt seit Dienstag beim neuen Mieter. Zweimal nachgefragt, zweimal vertröstet. Und am Ersten ist Einzug.</p>
+
+    <div class="compare">
+      <div class="panel panel--before">
+        <div class="panel__label">Bisher</div>
+        <ol>
+          <li>Ausdrucken, unterschreiben, wieder einscannen</li>
+          <li>Per Post oder als Mailanhang verschicken</li>
+          <li>Nachtelefonieren, wer schon unterschrieben hat</li>
+          <li>Das Original im Ordner suchen, wenn es gebraucht wird</li>
+        </ol>
+      </div>
+      <div class="compare__arrow"><svg><use href="#i-arrow"/></svg></div>
+      <div class="panel panel--after">
+        <div class="panel__label">Mit e-Signature</div>
+        <ol>
+          <li>Hochladen oder direkt aus jedem Programm drucken</li>
+          <li>Empfänger eintragen, der Link geht per E-Mail raus</li>
+          <li>Sehen, wer geöffnet und wer unterschrieben hat</li>
+          <li>Fertiges Dokument mit Signaturnachweis, zehn Jahre aufbewahrt</li>
+        </ol>
+        <div class="panel__cta">Das erspart Druck, Porto und das Hinterhertelefonieren.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Drucker -->
+<section class="section bg-navy" id="drucker">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Der e-Signature-Drucker</p>
+      <h2>Drucken statt hochladen<span class="dot">.</span></h2>
+      <p>e-Signature erscheint als Drucker auf Ihrem Rechner. Sie erstellen den Vertrag wie gewohnt, klicken auf Drucken und wählen e-Signature. Das Dokument landet in Ihrem Konto, die Felder für Unterschrift, Datum und Name sind schon gesetzt. Kein Speichern, kein Hochladen, kein Programmwechsel.</p>
+      <ol class="steps">
+        <li>
+          <span class="stepnum">1</span>
+          <div><strong>Einmal einrichten</strong><p>Den Drucker in den Einstellungen anlegen – unter Windows oder macOS.</p></div>
+        </li>
+        <li>
+          <span class="stepnum">2</span>
+          <div><strong>Drucken wählen</strong><p>In Word, im PDF-Programm oder in Ihrer Branchensoftware auf e-Signature drucken.</p></div>
+        </li>
+        <li>
+          <span class="stepnum">3</span>
+          <div><strong>Felder prüfen und senden</strong><p>Die Felder sind gesetzt. Kurz prüfen, Unterzeichner eintragen, absenden.</p></div>
+        </li>
+      </ol>
+      <div class="tabs">
+        <button class="tab is-active" type="button">Windows</button>
+        <button class="tab" type="button">macOS</button>
+      </div>
+      <p class="note">Aus jedem Programm, das drucken kann</p>
+      <a class="btn btn--primary" href="#preise">Kostenlos loslegen</a>
+    </div>
+
+    <div>
+      <div class="dialog">
+        <div class="dialog__title">Drucken</div>
+        <div class="dialog__sub">Mietvertrag Wiesenweg 14.docx</div>
+        <div class="dialog__label">Drucker</div>
+        <div class="printer-list">
+          <div class="printer printer--active">
+            <svg style="color:var(--gold)"><use href="#i-squiggle"/></svg>
+            <span>e-Signature</span>
+            <svg class="check" width="13" height="13"><use href="#i-check"/></svg>
+          </div>
+          <div class="printer"><svg><use href="#i-printer"/></svg><span>Bürodrucker 2. OG</span></div>
+          <div class="printer"><svg><use href="#i-file"/></svg><span>Als PDF speichern</span></div>
+        </div>
+        <div class="dialog__row"><span>Seiten: Alle (9)</span></div>
+        <div class="dialog__actions">
+          <button class="dialog__btn" type="button">Abbrechen</button>
+          <button class="dialog__btn dialog__btn--primary" type="button">Drucken</button>
+        </div>
+      </div>
+      <div class="toast">
+        <span class="toast__check"><svg width="13" height="13"><use href="#i-check"/></svg></span>
+        <span><strong>In e-Signature angekommen</strong>Mietvertrag Wiesenweg 14 · Felder gesetzt, bitte prüfen</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Fünf Schritte -->
+<section class="section bg-grey">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">So funktioniert es</p>
+      <h2>Fünf Schritte bis zum unterschriebenen Vertrag<span class="dot">.</span></h2>
+    </div>
+
+    <div class="flow">
+      <article class="stepcard">
+        <span class="stepcard__tag">Schritt 1</span>
+        <div class="stepcard__art"><svg><use href="#i-printer"/></svg></div>
+        <h3>Drucken oder hochladen</h3>
+        <p>Über den e-Signature-Drucker aus jedem Programm oder als Datei: PDF, Word, ODT, RTF, TXT oder Foto, je bis 20 MB. Mehrere Dokumente gehören zusammen in ein Dossier.</p>
+        <span class="flow__arrow"><svg><use href="#i-arrow"/></svg></span>
+      </article>
+      <article class="stepcard">
+        <span class="stepcard__tag">Schritt 2</span>
+        <div class="stepcard__art"><svg><use href="#i-users"/></svg></div>
+        <h3>Empfänger eintragen</h3>
+        <p>Name und E-Mail-Adresse – so viele, wie unterschreiben müssen.</p>
+        <span class="flow__arrow"><svg><use href="#i-arrow"/></svg></span>
+      </article>
+      <article class="stepcard">
+        <span class="stepcard__tag">Schritt 3</span>
+        <div class="stepcard__art"><svg><use href="#i-file"/></svg></div>
+        <h3>Felder setzen</h3>
+        <p>Die Felder für Unterschrift, Datum und Name werden vorgeschlagen. Jedes Feld lässt sich verschieben – oder Sie setzen alles selbst.</p>
+      </article>
+    </div>
+
+    <div class="flow flow--2">
+      <article class="stepcard">
+        <span class="stepcard__tag">Schritt 4</span>
+        <div class="stepcard__art"><svg><use href="#i-send"/></svg></div>
+        <h3>Senden</h3>
+        <p>Unterschrieben wird im Browser, ohne Konto und ohne App.</p>
+        <span class="flow__arrow"><svg><use href="#i-arrow"/></svg></span>
+      </article>
+      <article class="stepcard">
+        <span class="stepcard__tag">Schritt 5</span>
+        <div class="stepcard__art"><svg><use href="#i-eye"/></svg></div>
+        <h3>Im Blick behalten</h3>
+        <p>Wer geöffnet und wer unterschrieben hat, steht im Dossier. Wer fehlt, wird automatisch erinnert.</p>
+      </article>
+    </div>
+
+    <div class="center-cta"><a class="btn btn--primary" href="#preise">Kostenlos loslegen</a></div>
+  </div>
+</section>
+
+<!-- Branchen -->
+<section class="section bg-white" id="branchen">
+  <div class="wrap">
+    <div class="section-head section-head--wide">
+      <p class="eyebrow">Anwendungsbeispiele</p>
+      <h2>Für alle, die Verträge unterschreiben lassen<span class="dot">.</span></h2>
+      <p>Branche wählen und sehen, welche Dokumente sich digital unterschreiben lassen – und was das bei den eigenen Mengen kostet.</p>
+    </div>
+
+    <div class="industries">
+      <div class="industry">
+        <div class="industry__art"><svg><use href="#i-building"/></svg></div>
+        <div class="industry__name"><span class="industry__num">01</span><h3>Hausverwaltungen</h3></div>
+        <div>
+          <p>Vom Mietvertrag bis zum Umlaufbeschluss – ohne Serienbrief und Rücklaufliste.</p>
+          <div class="industry__docs">Typische Dokumente</div>
+          <div class="industry__docs-list">Mietvertrag · Übergabeprotokoll · Mieterhöhung · Umlaufbeschluss · Verwaltervertrag</div>
+        </div>
+        <a class="textlink industry__link" href="#">Für Hausverwaltungen <svg><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="industry">
+        <div class="industry__art"><svg><use href="#i-handshake"/></svg></div>
+        <div class="industry__name"><span class="industry__num">02</span><h3>Immobilienmakler</h3></div>
+        <div>
+          <p>Den Auftrag unterschrieben haben, bevor der Mitbewerber anruft.</p>
+          <div class="industry__docs">Typische Dokumente</div>
+          <div class="industry__docs-list">Maklervertrag · Suchauftrag · Mieterselbstauskunft · Mietvertrag</div>
+        </div>
+        <a class="textlink industry__link" href="#">Für Immobilienmakler <svg><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="industry">
+        <div class="industry__art"><svg><use href="#i-tools"/></svg></div>
+        <div class="industry__name"><span class="industry__num">03</span><h3>Handwerk</h3></div>
+        <div>
+          <p>Angebot raus, Zusage zurück – auch wenn der Kunde gerade nicht zu Hause ist.</p>
+          <div class="industry__docs">Typische Dokumente</div>
+          <div class="industry__docs-list">Angebot · Auftrag · Nachtrag · Abnahmeprotokoll</div>
+        </div>
+        <a class="textlink industry__link" href="#">Für Handwerksbetriebe <svg><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="industry">
+        <div class="industry__art"><svg><use href="#i-home"/></svg></div>
+        <div class="industry__name"><span class="industry__num">04</span><h3>Vermieter</h3></div>
+        <div>
+          <p>Ein paar Verträge im Jahr – kostenlos, ohne Grundgebühr.</p>
+          <div class="industry__docs">Typische Dokumente</div>
+          <div class="industry__docs-list">Mietvertrag · Nachtrag · SEPA-Mandat · Übergabeprotokoll</div>
+        </div>
+        <a class="textlink industry__link" href="#">Für Vermieter <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Vergleich -->
+<section class="section bg-grey">
+  <div class="wrap">
+    <div class="section-head section-head--wide">
+      <p class="eyebrow">Unterschrift ist nicht gleich Unterschrift</p>
+      <h2>Ein Unterschriftsbild im PDF beweist wenig<span class="dot">.</span></h2>
+      <p>Für viele heißt digital unterschreiben: PDF per Mail, der Mieter fügt ein Bild seiner Unterschrift ein, die Verwaltung macht es genauso. Das ist schnell – aber im Streit lässt sich kaum belegen, wer wann was unterschrieben hat.</p>
+    </div>
+
+    <div class="table">
+      <div class="table__row">
+        <div class="table__cell table__cell--head">Im Streitfall</div>
+        <div class="table__cell table__cell--head">PDF mit eingefügtem Unterschriftsbild</div>
+        <div class="table__cell table__cell--head table__cell--head2" style="color:#fff">Mit e-Signature</div>
+      </div>
+      <div class="table__row">
+        <div class="table__cell table__cell--label">Wer hat unterschrieben?</div>
+        <div class="table__cell table__cell--before"><span class="mark mark--x">✕</span><span class="txt">Nicht belegbar. Ein Unterschriftsbild lässt sich kopieren und in jedes Dokument einsetzen.</span></div>
+        <div class="table__cell table__cell--after"><span class="mark mark--ok">✓</span><span class="txt">Jeder Unterzeichner bestätigt sich über sein Postfach mit einem Code und erhält ein eigenes Zertifikat.</span></div>
+      </div>
+      <div class="table__row">
+        <div class="table__cell table__cell--label">Wurde danach etwas geändert?</div>
+        <div class="table__cell table__cell--before"><span class="mark mark--x">✕</span><span class="txt">Nicht erkennbar. Seiten lassen sich austauschen, Text lässt sich bearbeiten.</span></div>
+        <div class="table__cell table__cell--after"><span class="mark mark--ok">✓</span><span class="txt">Jede nachträgliche Änderung macht die Signatur erkennbar ungültig.</span></div>
+      </div>
+      <div class="table__row">
+        <div class="table__cell table__cell--label">Wann wurde unterschrieben?</div>
+        <div class="table__cell table__cell--before"><span class="mark mark--x">✕</span><span class="txt">Nur das Datum, das jemand von Hand eingetragen hat.</span></div>
+        <div class="table__cell table__cell--after"><span class="mark mark--ok">✓</span><span class="txt">Zeitpunkt jedes Schritts mit IP-Adresse und eingebettetem Zeitstempel.</span></div>
+      </div>
+      <div class="table__row">
+        <div class="table__cell table__cell--label">Welche Fassung gilt?</div>
+        <div class="table__cell table__cell--before"><span class="mark mark--x">✕</span><span class="txt">Mehrere PDFs in verschiedenen Postfächern, jede Seite eine andere Datei.</span></div>
+        <div class="table__cell table__cell--after"><span class="mark mark--ok">✓</span><span class="txt">Ein abgeschlossenes Dokument – alle Beteiligten bekommen dieselbe Datei.</span></div>
+      </div>
+      <div class="table__row">
+        <div class="table__cell table__cell--label">Was legen Sie vor?</div>
+        <div class="table__cell table__cell--before"><span class="mark mark--x">✕</span><span class="txt">Eine Datei und einen Mailverlauf.</span></div>
+        <div class="table__cell table__cell--after"><span class="mark mark--ok">✓</span><span class="txt">Das signierte Dokument und einen Signaturnachweis, zehn Jahre aufbewahrt.</span></div>
+      </div>
+    </div>
+
+    <p class="legend">Ein eingefügtes Unterschriftsbild ist eine einfache elektronische Signatur (EES, englisch SES). Für formfreie Verträge kann das genügen. Bestreitet die Gegenseite die Unterschrift, müssen Sie belegen, dass sie es war. Elektronische Dokumente würdigt das Gericht frei — je mehr Nachweise vorliegen, desto besser. Überblick, keine Rechtsberatung.</p>
+    <p style="margin-top:18px"><a class="textlink" href="#">Mehr im Ratgeber <svg><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<!-- Sicherheit -->
+<section class="section bg-navy">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Sicherheit und Nachweis</p>
+      <h2>Eingebaut, nicht nachgerüstet<span class="dot">.</span></h2>
+    </div>
+
+    <div class="cards-3">
+      <article class="feature">
+        <div class="feature__art"><svg><use href="#i-seal"/></svg></div>
+        <h3>Fortgeschrittene Signatur (FES / AES) nach eIDAS Art. 26</h3>
+        <p>Jeder Unterzeichner bekommt ein eigenes Zertifikat. Die Unterschrift ist eindeutig ihm zugeordnet.</p>
+      </article>
+      <article class="feature">
+        <div class="feature__art"><svg><use href="#i-key"/></svg></div>
+        <h3>Der Schlüssel bleibt beim Unterzeichner</h3>
+        <p>Der Signaturschlüssel entsteht im Browser und verlässt das Gerät nicht.</p>
+      </article>
+      <article class="feature">
+        <div class="feature__art"><svg><use href="#i-lock"/></svg></div>
+        <h3>Änderungen fallen auf</h3>
+        <p>Jede nachträgliche Änderung am Dokument macht die Signatur erkennbar ungültig.</p>
+      </article>
+      <article class="feature">
+        <div class="feature__art"><svg><use href="#i-collect"/></svg></div>
+        <h3>Signaturnachweis zu jedem Vorgang</h3>
+        <p>Wer wann geöffnet und unterschrieben hat – mit eingebettetem Zeitstempel im PDF.</p>
+      </article>
+      <article class="feature">
+        <div class="feature__art"><svg><use href="#i-mail"/></svg></div>
+        <h3>Identifizierung per E-Mail</h3>
+        <p>Unterzeichner bestätigen sich über ihr E-Mail-Postfach und einen Bestätigungscode.</p>
+      </article>
+      <article class="feature">
+        <div class="feature__art"><svg><use href="#i-clock"/></svg></div>
+        <h3>Zehn Jahre aufbewahrt</h3>
+        <p>Abgeschlossene Dokumente und Nachweise bleiben zehn Jahre erhalten. Keine Tracking- oder Werbe-Cookies.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Über uns -->
+<section class="section bg-white">
+  <div class="wrap founder">
+    <div class="founder__media">
+      <img src="assets/team.jpg" alt="Illustration der beiden Gründer">
+    </div>
+    <div>
+      <p class="eyebrow">Aus der eigenen Praxis</p>
+      <h2>Wir lassen selbst jeden Tag Verträge unterschreiben<span class="dot">.</span></h2>
+      <p>Hinter e-Signature steht ein Team aus Hausverwaltern, Maklern und einem Hausmeisterservice. Mietverträge, Maklerverträge, Verwalterverträge, Hausmeisteraufträge, Strom- und Gasverträge: Bei uns will täglich etwas unterschrieben werden.</p>
+      <p>Die bekannten Werkzeuge waren dafür zu umständlich und wurden mit jedem weiteren Mitarbeiter teurer. Also haben wir gebaut, was wir selbst brauchen – und nutzen es in allen unseren Firmen.</p>
+      <div class="signature">
+        <svg><use href="#i-squiggle"/></svg>
+        <div>
+          <strong>Felix und Moritz Stöckl</strong>
+          <span>Geschäftsführer, Magdeburg</span>
+        </div>
+      </div>
+      <a class="btn btn--primary" href="#preise">Kostenlos loslegen</a>
+    </div>
+  </div>
+</section>
+
+<!-- Kostenlos -->
+<section class="section bg-grey" id="preise">
+  <div class="wrap">
+    <div class="section-head section-head--wide">
+      <p class="eyebrow">Kostenlos</p>
+      <h2>Ihr ganzes Team, dauerhaft kostenlos<span class="dot">.</span></h2>
+      <p>Keine Grundgebühr, kein Preis pro Dossier, kein Aufpreis pro Nutzer. Ein Dossier ist ein ganzer Vorgang: Mietvertrag, Ummeldung für Strom und Gas, Widerrufsbelehrung und was sonst dazugehört. Alles davon kostet nichts.</p>
+    </div>
+
+    <div class="pricing">
+      <div class="pricecard">
+        <div class="pricecard__top">
+          <span class="pricecard__label">Unser Preis</span>
+          <span class="price__badge">Für immer kostenlos</span>
+        </div>
+
+        <div class="price">
+          <span class="price__now">0</span>
+          <span class="price__cur">€</span>
+          <span class="price__per">pro Monat, ohne Abo</span>
+        </div>
+
+        <div class="pricecard__plan">Kostenlos – für alle im Team</div>
+        <div class="pricecard__row">
+          <span class="pricecard__avg">0 € Grundgebühr</span>
+          <span class="pricecard__avg">0 € pro Dossier</span>
+        </div>
+        <div class="pricecard__row">
+          <span class="pricecard__avg">0 € pro Nutzer</span>
+          <span class="pricecard__avg">0 € pro Unterschrift</span>
+        </div>
+        <div class="pricecard__row"><span>Beliebig viele Dossiers, Dokumente und Unterzeichner. Keine Testphase, kein Ablaufdatum.</span></div>
+        <div class="pricecard__small">Keine Zahlungsdaten, keine Kreditkarte, keine Laufzeit – für Privatkunden wie für Unternehmer.</div>
+      </div>
+
+      <div class="side">
+        <h4>In der kostenlosen Version enthalten</h4>
+        <ul class="ticks">
+          <li><svg><use href="#i-check"/></svg>Beliebig viele Nutzer im Team</li>
+          <li><svg><use href="#i-check"/></svg>Fortgeschrittene Signatur (FES / AES) bei jedem Dossier inklusive</li>
+          <li><svg><use href="#i-check"/></svg>Beliebig viele Unterzeichner je Dossier</li>
+          <li><svg><use href="#i-check"/></svg>Mehrere Dokumente in einem Dossier</li>
+          <li><svg><use href="#i-check"/></svg>Signaturnachweis zu jedem Dossier</li>
+          <li><svg><use href="#i-check"/></svg>Zehn Jahre Aufbewahrung</li>
+          <li><svg><use href="#i-check"/></svg>Drucker für Windows und macOS</li>
+        </ul>
+
+        <div class="side__block">
+          <h5>Kein Kleingedrucktes</h5>
+          <p>Ein Vertrag im Jahr oder fünftausend im Monat: Der Preis bleibt derselbe. Es gibt keinen Tarifwechsel, keine Verbrauchsabrechnung und keine Kündigung.</p>
+        </div>
+
+        <a class="btn btn--primary btn--full" href="#">Kostenlos Konto anlegen</a>
+        <p class="note">Kein Abo, keine Kreditkarte, keine Laufzeit.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Enterprise -->
+<section class="section bg-white">
+  <div class="wrap enterprise">
+    <div>
+      <p class="eyebrow">White Label</p>
+      <h2>Mehr als 10.000 Dossiers im Monat<span class="dot">?</span></h2>
+      <p>Auch dann bleibt e-Signature kostenlos. Auf Wunsch passen wir die Oberfläche vollständig an Ihr Firmendesign an. Ihre Unterzeichner sehen dann Ihre Marke und nicht unsere.</p>
+    </div>
+    <div class="entcard">
+      <h4>Das gehört dazu</h4>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>White Label: e-Signature in Ihrem Firmendesign</li>
+        <li><svg><use href="#i-check"/></svg>Beliebig viele Dossiers, ohne Aufpreis</li>
+        <li><svg><use href="#i-check"/></svg>Einrichtung nach Ihrem Bedarf</li>
+      </ul>
+      <a class="btn btn--primary btn--full" href="#">White Label anfragen</a>
+      <p class="note">Schreiben Sie uns. Wir melden uns bei Ihnen.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Welche Unterschrift -->
+<section class="section bg-navy" id="stufen">
+  <div class="wrap">
+    <div class="section-head section-head--wide">
+      <p class="eyebrow">Welche Unterschrift brauche ich?</p>
+      <h2>Welche Unterschrift für welchen Vertrag<span class="dot">.</span></h2>
+      <p>Für die meisten Verträge schreibt das Gesetz keine besondere Form vor. Die Übersicht zeigt, welche Stufe wofür ausreicht und was heute abgedeckt ist.</p>
+    </div>
+
+    <div class="levels">
+      <article class="level">
+        <div class="level__sq"></div>
+        <div class="level__code">EES / SES</div>
+        <h3>Einfache Signatur</h3>
+        <p>Reicht für formfreie Verträge und für Textform. Bei e-Signature ist bereits die höhere Stufe FES (AES) enthalten.</p>
+        <dl class="level__meta">
+          <dt>Zum Beispiel</dt>
+          <dd>Unbefristeter Mietvertrag, Übergabeprotokoll, Maklervertrag, Angebot</dd>
+          <dt>Bei e-Signature</dt>
+          <dd>Durch FES (AES) abgedeckt</dd>
+        </dl>
+      </article>
+
+      <article class="level">
+        <div class="level__sq level__sq--gold"></div>
+        <div class="level__code">FES / AES</div>
+        <h3>Fortgeschrittene Signatur</h3>
+        <p>Ordnet die Unterschrift eindeutig zu und macht jede spätere Änderung erkennbar. Mehr Beweiskraft, ohne Mehraufwand für den Unterzeichner.</p>
+        <dl class="level__meta">
+          <dt>Zum Beispiel</dt>
+          <dd>Alles von oben, wenn es auf den Nachweis ankommt</dd>
+          <dt>Bei e-Signature</dt>
+          <dd>Bei jedem Dossier inklusive</dd>
+        </dl>
+      </article>
+
+      <article class="level">
+        <div class="level__sq level__sq--tan"></div>
+        <div class="level__code">QES</div>
+        <h3>Qualifizierte Signatur</h3>
+        <p>Ersetzt die gesetzliche Schriftform, wo das erlaubt ist.</p>
+        <dl class="level__meta">
+          <dt>Zum Beispiel</dt>
+          <dd>Befristeter Mietvertrag über ein Jahr, Staffel- und Indexmiete, Kündigung einer Wohnung</dd>
+          <dt>Bei e-Signature</dt>
+          <dd>In Arbeit, kommt später dazu</dd>
+        </dl>
+      </article>
+
+      <article class="level">
+        <div class="level__sq level__sq--dim"></div>
+        <div class="level__code">Papier</div>
+        <h3>Nicht elektronisch</h3>
+        <p>Hier genügt auch eine qualifizierte Signatur allein nicht. Es muss handschriftlich auf Papier unterschrieben oder notariell beurkundet werden.</p>
+        <dl class="level__meta">
+          <dt>Zum Beispiel</dt>
+          <dd>Private Mietbürgschaft, Immobilienkaufvertrag beim Notar</dd>
+          <dt>Bei e-Signature</dt>
+          <dd>Erst nach einer Gesetzesänderung möglich</dd>
+        </dl>
+      </article>
+    </div>
+
+    <div class="levels__foot">
+      <span>Kurzüberblick, keine Rechtsberatung.</span>
+      <a class="textlink" href="#">Zum ausführlichen Ratgeber <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section bg-white">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow">Häufige Fragen</p>
+      <h2>Gut zu wissen<span class="dot">.</span></h2>
+      <p>Ihre Frage ist nicht dabei? Schreiben Sie uns, wir antworten persönlich.</p>
+      <a class="btn btn--ghost" href="#">Frage stellen</a>
+    </div>
+    <div class="accordion">
+      <details class="acc" open>
+        <summary>Braucht mein Empfänger ein Konto?<span class="icon">+</span></summary>
+        <div class="acc__body">Nein. Er bekommt einen Link per E-Mail, bestätigt sich mit einem Code aus seinem Postfach und unterschreibt im Browser – am Rechner oder am Handy.</div>
+      </details>
+      <details class="acc">
+        <summary>Ist eine digitale Unterschrift gültig?<span class="icon">+</span></summary>
+        <div class="acc__body">Für die meisten Verträge ist keine besondere Form vorgeschrieben; dann genügt die einfache elektronische Signatur (EES/SES). e-Signature setzt bei jedem Dossier die fortgeschrittene Signatur (FES/AES) nach eIDAS ein. Wo das Gesetz Schriftform verlangt – etwa beim befristeten Mietvertrag über ein Jahr oder bei der Kündigung einer Wohnung – braucht es die qualifizierte Signatur. Daran wird gearbeitet.</div>
+      </details>
+      <details class="acc">
+        <summary>Was ist ein Dossier?<span class="icon">+</span></summary>
+        <div class="acc__body">Ein Dossier ist ein Vorgang, den Sie zur Unterschrift versenden. Darin können beliebig viele Dokumente stecken – Mietvertrag, Ummeldung für Strom und Gas, SEPA-Mandat, Widerrufsbelehrung. Das Dossier bleibt ein Dossier – und es kostet nichts, ob ein Dokument darin steckt oder fünf.</div>
+      </details>
+      <details class="acc">
+        <summary>Kostet es mehr, wenn mehrere Personen unterschreiben?<span class="icon">+</span></summary>
+        <div class="acc__body">Nein. Ob eine Person unterschreibt oder fünf – es kostet nichts extra. Auch mehrere Dokumente in einem Dossier ändern nichts.</div>
+      </details>
+      <details class="acc">
+        <summary>Wie viele Nutzer können wir anlegen?<span class="icon">+</span></summary>
+        <div class="acc__body">Beliebig viele. Das ganze Team arbeitet in einem Konto, ohne Aufpreis pro Nutzer.</div>
+      </details>
+      <details class="acc">
+        <summary>Was kostet e-Signature?<span class="icon">+</span></summary>
+        <div class="acc__body">Nichts. Es gibt keine Grundgebühr, keinen Preis pro Dossier und keinen Aufpreis pro Nutzer oder Unterzeichner. Sie brauchen keine Zahlungsdaten und keine Kreditkarte, es gibt keine Testphase, die endet, und keine Laufzeit, die gekündigt werden muss.</div>
+      </details>
+      <details class="acc">
+        <summary>Kann ich eine Mietbürgschaft digital unterschreiben lassen?<span class="icon">+</span></summary>
+        <div class="acc__body">Nein. Eine private Bürgschaft braucht die Schriftform. Hier genügt auch eine qualifizierte elektronische Signatur allein nicht.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Abschluss -->
+<section class="bg-navy final">
+  <div class="final__mark" aria-hidden="true">e</div>
+  <div class="wrap">
+    <h2>Den nächsten Vertrag gleich digital verschicken<span class="dot">.</span></h2>
+    <p>Von Anfang an kostenlos: ohne Testphase, ohne Zahlungsdaten, ohne Abo – für das ganze Team.</p>
+    <a class="btn btn--light" href="#preise">Kostenlos loslegen</a>
+  </div>
+</section>
+
+<footer class="footer bg-navy">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#">
+          <svg class="logo__mark"><use href="#i-squiggle"/></svg>
+          <span class="logo__text">e-Signature</span>
+        </a>
+        <p>Verträge digital unterschreiben lassen. Fortgeschrittene Signatur (FES, englisch AES) bei jedem Dossier, egal wie viele unterschreiben.</p>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="#funktionen">Funktionen</a></li>
+          <li><a href="#drucker">Drucker</a></li>
+          <li><a href="#preise">Kostenlos</a></li>
+          <li><a href="#stufen">Ratgeber: Welche Unterschrift?</a></li>
+          <li><a href="#">Anmelden</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Anwendungsbeispiele</h4>
+        <ul>
+          <li><a href="#branchen">Hausverwaltungen</a></li>
+          <li><a href="#branchen">Immobilienmakler</a></li>
+          <li><a href="#branchen">Handwerk</a></li>
+          <li><a href="#branchen">Vermieter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>e-Signature ist eine Marke der realtor.one GmbH, Magdeburg</span>
+      <nav>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB Unternehmer</a>
+        <a href="#">AGB Verbraucher</a>
+        <a href="#">Feedback</a>
+        <span>© 2026 realtor.one GmbH</span>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
